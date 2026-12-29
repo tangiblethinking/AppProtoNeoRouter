@@ -53,6 +53,10 @@
     { "source": "/collaboration", "destination": "https://opodesignonovo.vercel.app" },
     { "source": "/collaboration/:path*", "destination": "https://opodesignonovo.vercel.app/:path*" },
 
+    { "source": "/aeo", "destination": "https://01xape.vercel.app/aeo" },
+    { "source": "/aeo/", "destination": "https://01xape.vercel.app/aeo/" },
+    { "source": "/aeo/:path*", "destination": "https://01xape.vercel.app/aeo/:path*" },
+
     { "source": "/", "destination": "https://portforag-test.vercel.app" },
     { "source": "/:path*", "destination": "https://portforag-test.vercel.app/:path*" }
   ]
